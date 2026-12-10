@@ -52,3 +52,15 @@
     * Phát triển Trợ lý AI Agent "Hỏi Bếp" (v1 & v2): tích hợp LLM (Gemini / Vertex AI / OpenAI), xây dựng API & dịch vụ Agent theo phiên tài khoản, bộ lọc phạm vi & chống ảo giác ID, tính năng tự động chuyển trang và thao tác trực tiếp trên web, biên soạn bộ tài liệu tri thức `tai-lieu-web/` tối ưu ~75% token và thiết kế giao diện khung chat AI mới
     * Nâng cấp cụm 3 nút thanh đầu trang (Thông báo, Cài đặt tự động lưu, Tài khoản), tích hợp hiệu ứng âm thanh tương tác Web Audio API 
     * Xây dựng và chuẩn hóa bộ 250 ảnh món ăn riêng biệt, cập nhật vào database và nối hiển thị trực tiếp từng món trên toàn bộ giao diện (Khám phá, Thực đơn hôm nay, Tổng quan, Đổi món)
+### 4. Lê Minh Trí
+* Mssv : 25127527
+* Git username: Trí Lê, Trí Lê HCMUS
+* Tổng lượng commit: 37 
+* Tóm tắt công việc/ đóng góp: 
+    * Thiết kế và xây dựng giao diện trang kết quả thực đơn: hiển thị tổng kết ngân sách, các tab thực đơn theo ngày và tính toán chi phí nấu ăn thực tế
+    * Phát triển thuật toán tiền xử lý lọc nguyên liệu dị ứng phân theo vai trò: loại bỏ hoàn toàn nhóm món ăn nếu chất dị ứng ở vai trò chính; giữ lại món và tự động xóa nguyên liệu khỏi danh sách thành phần, công thức chế biến cũng như danh sách đi chợ nếu chất dị ứng ở vai trò phụ
+    * Cập nhật logic bộ lập kế hoạch thực đơn, để đồng bộ và gợi ý bình thường các món có nguyên liệu dị ứng phụ sau khi đã lọc sạch thành phần đó
+    * Xây dựng chế độ thiết lập "Không có tủ lạnh": tự động chuyển chu kỳ mua sắm từ mỗi 3 ngày sang mua hằng ngày và ẩn quản lý tồn kho nguyên liệu tươi sống cho phù hợp điều kiện sinh hoạt của sinh viên
+    * Thiết kế lại và chuẩn hóa toàn bộ cơ sở dữ liệu món ăn và nguyên liệu từ đầu (reset dữ liệu cũ, loại bỏ trùng lặp và chuẩn hóa đơn vị đo lường, hạn sử dụng). 
+    * Xây dựng cấu trúc cơ sở dữ liệu phân cấp 3 tầng: **10 nhóm nguyên liệu chính × 5 nhánh nguyên liệu cụ thể × 5 món ăn = 250 món ăn** (mỗi món chính đều đi kèm rau củ và tinh bột cân đối). 
+    * Nghiên cứu và áp dụng tiêu chuẩn định lượng dinh dưỡng quân đội (~1.050 – 1.160 kcal/bữa chính) làm cơ sở tính toán khẩu phần, năng lượng, đạm, tinh bột và chất xơ cho toàn bộ 250 món ăn.
