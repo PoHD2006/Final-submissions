@@ -52,3 +52,16 @@
     * Phát triển Trợ lý AI Agent "Hỏi Bếp" (v1 & v2): tích hợp LLM (Gemini / Vertex AI / OpenAI), xây dựng API & dịch vụ Agent theo phiên tài khoản, bộ lọc phạm vi & chống ảo giác ID, tính năng tự động chuyển trang và thao tác trực tiếp trên web, biên soạn bộ tài liệu tri thức `tai-lieu-web/` tối ưu ~75% token và thiết kế giao diện khung chat AI mới
     * Nâng cấp cụm 3 nút thanh đầu trang (Thông báo, Cài đặt tự động lưu, Tài khoản), tích hợp hiệu ứng âm thanh tương tác Web Audio API 
     * Xây dựng và chuẩn hóa bộ 250 ảnh món ăn riêng biệt, cập nhật vào database và nối hiển thị trực tiếp từng món trên toàn bộ giao diện (Khám phá, Thực đơn hôm nay, Tổng quan, Đổi món)
+
+### 4.Nguyễn Trung Kiên
+* Mssv : 25127397 
+* Git username: The-Kice
+* Tổng lượng commit: 10
+* Tóm tắt công việc/ đóng góp: 
+    * Review,feedback các chức năng trước khi nhóm trưởng gộp
+    * Tester
+    * Thuyết trình, làm/kiểm kê report. 
+    * Tham gia xây dựng thuật toán của hệ thống
+
+
+
