@@ -98,3 +98,4 @@
     * Tester
     * Thuyết trình, làm/kiểm kê report. 
     * Tham gia xây dựng thuật toán của hệ thống
+    * Review video thuyết trình
