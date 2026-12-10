@@ -38,4 +38,17 @@
     * Xây dựng Bảng trợ giúp người mới (9 bước tương tác bằng spotl
 
 
-
+### 3. Hồ Hoàng Tiến Dũng 
+* Mssv : 25127304
+* Git username: zun3017
+* Tổng lượng commit: 125
+* Tóm tắt công việc/ đóng góp: 
+    * Xây dựng khung giao diện web mới (trang chủ, đăng nhập, dashboard, giao diện sáng/tối Dark Mode & responsive) và tinh chỉnh UI 
+    * Khởi tạo database món ăn ban đầu, xây dựng hệ thống tài khoản demo kèm dữ liệu mẫu phục vụ kiểm thử và demo nhóm
+    * Tham gia gộp code và tích hợp luồng tính năng của các thành viên trên các nhánh phát triển
+    * Xây dựng tính năng Khám phá món ăn (trang công khai và tab trong dashboard) kèm bộ lọc và tìm kiếm món
+    * Thiết kế và triển khai trang Tổng quan 4 tầng: Hero chào cá nhân hóa & gợi ý hành động ưu tiên, hiệu ứng nổi lửa chuỗi đăng nhập kiểu TikTok, dải thói quen tự nấu 7 ngày, vòng tròn mục tiêu tuần, hệ thống 5 huy hiệu thành tích tự mở khóa và đồng bộ dữ liệu nấu ăn với đánh giá món
+    * Nâng cấp phân tích tài chính trên trang Quản lý ngân sách và Lịch sử & Thống kê: mở rộng API lịch sử kế hoạch, thêm thẻ Định mức ngày hôm nay, biểu đồ vòng tròn đồng tâm 2 lớp Tốc độ đốt tiền (burn-rate), cụm 5 biểu đồ thống kê thuần SVG (Dự chi vs Thực chi, suy giảm ngân sách, cơ cấu nhóm thực phẩm, chi phí trung bình theo bữa, Top 5 món ăn) và ngăn Xem chi tiết từng lần mua
+    * Phát triển Trợ lý AI Agent "Hỏi Bếp" (v1 & v2): tích hợp LLM (Gemini / Vertex AI / OpenAI), xây dựng API & dịch vụ Agent theo phiên tài khoản, bộ lọc phạm vi & chống ảo giác ID, tính năng tự động chuyển trang và thao tác trực tiếp trên web, biên soạn bộ tài liệu tri thức `tai-lieu-web/` tối ưu ~75% token và thiết kế giao diện khung chat AI mới
+    * Nâng cấp cụm 3 nút thanh đầu trang (Thông báo, Cài đặt tự động lưu, Tài khoản), tích hợp hiệu ứng âm thanh tương tác Web Audio API 
+    * Xây dựng và chuẩn hóa bộ 250 ảnh món ăn riêng biệt, cập nhật vào database và nối hiển thị trực tiếp từng món trên toàn bộ giao diện (Khám phá, Thực đơn hôm nay, Tổng quan, Đổi món)
