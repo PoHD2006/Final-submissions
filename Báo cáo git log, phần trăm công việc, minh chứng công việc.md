@@ -35,7 +35,8 @@
     * Nâng cấp 1 tk khách thành tài khoản chính thức để giữ nguyên toàn bộ kế hoạch.
     * Phát triển tính năng Đặt lại/Đổi mật khẩu ngay trong ngăn Tài khoản cá nhân.
     * Triển khai bảng màu Dark Mode.
-    * Xây dựng Bảng trợ giúp người mới (9 bước tương tác bằng spotlt)
+    * Xây dựng Bảng trợ giúp người mới (9 bước tương tác bằng spotlight)
+    * Thuyết trình và phụ làm vài phần trong report.
 
 
 ### 3. Hồ Hoàng Tiến Dũng 
