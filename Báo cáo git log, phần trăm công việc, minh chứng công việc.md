@@ -8,6 +8,7 @@
     * Là người gộp chính các tính năng của các thành viên ( bằng phương pháp rebase nên không hiện commit )
     * 	Xây dựng bản Quản lý ngân sách và Lịch sử ban đầu 
     * 	Triển khai tính năng xác định nơi ở trong form thiết lập kế hoạch 
+    *   Tạo ra khung form output cuối cùng khi bấm vào tìm phương án cho kế hoạch mới 
     * Tinh gọn trang Thực đơn: Loại bỏ những luồng chức năng chưa làm khi demo 
     * Xây dựng tracking đi chợ 
     * Hoàn thiện thuật toán đổi món  
