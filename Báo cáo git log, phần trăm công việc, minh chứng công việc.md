@@ -35,7 +35,7 @@
     * Nâng cấp 1 tk khách thành tài khoản chính thức để giữ nguyên toàn bộ kế hoạch.
     * Phát triển tính năng Đặt lại/Đổi mật khẩu ngay trong ngăn Tài khoản cá nhân.
     * Triển khai bảng màu Dark Mode.
-    * Xây dựng Bảng trợ giúp người mới (9 bước tương tác bằng spotl
+    * Xây dựng Bảng trợ giúp người mới (9 bước tương tác bằng spotlt)
 
 
 ### 3. Hồ Hoàng Tiến Dũng 
@@ -53,7 +53,43 @@
     * Nâng cấp cụm 3 nút thanh đầu trang (Thông báo, Cài đặt tự động lưu, Tài khoản), tích hợp hiệu ứng âm thanh tương tác Web Audio API 
     * Xây dựng và chuẩn hóa bộ 250 ảnh món ăn riêng biệt, cập nhật vào database và nối hiển thị trực tiếp từng món trên toàn bộ giao diện (Khám phá, Thực đơn hôm nay, Tổng quan, Đổi món)
 
-### 4.Nguyễn Trung Kiên
+### 4. Nguyễn Chí Vĩ
+* MSSV : 25127549
+* Git username: Nguyen Chi Vi
+* Tổng lượng commit: 8
+* Tóm tắt công việc/ đóng góp: 
+    * Xây dựng phần nhập thông tin ở "Thiết Lập kế hoạch".
+    * Xây dựng bước đầu tính năng đổi món (chưa phải bản cuối cùng nhưng có thể chạy được), đánh dấu món đã nấu, đánh giá món ăn, xem lịch sử món ăn đã nấu và đánh giá. 
+    * Thêm tùy chọn cho người dùng có phượng tiện di chuyển hay không, có tủ lạnh hay không.
+    * Thiết kế thuật toán để chọn cửa hàng S thông qua hàm Score(S), xây dựng thuật toán tính chi phí hiệu dụng của món hàng i ( C_eff(i) ).
+
+
+### 5. Phạm Tiến Đạt
+* Mssv : 25127034
+* Git username: Pham Tien Dat, phamtiendat37-max
+* Tổng lượng commit: 21
+* Tóm tắt công việc/ đóng góp: 
+    * Xây dựng cấu trúc database (`stores`, `store_items`) và chuẩn hóa dữ liệu thực tế cho 5 cửa hàng quanh khu vực ĐH Khoa học Tự nhiên
+    * Phát triển thuật toán tính điểm khả thi cửa hàng $F(d,n)$ dựa trên khoảng cách và mức độ đáp ứng nguyên liệu cho tính năng đi chợ
+    * Xây dựng giao diện Bento Box và logic theo dõi hạn sử dụng cho tính năng quản lý nguyên liệu tồn kho trong tủ lạnh (`pantry-inventory`)
+    * Thiết kế lại giao diện và hoàn thiện nội dung trang giới thiệu (`about.html`) theo bố cục Bento Box cho hệ thống AI Assistant bếp sinh viên
+    * Tham gia rà soát, đồng bộ và gộp code giữa các nhánh tính năng của nhóm (`feature/Dat`, `feature/Dung`)
+    * Tham gia phân rã bài toán (problem decomposition) và đề xuất ý tưởng, định hướng giải pháp cho các bài toán con (sub-problems) cốt lõi của hệ thống trong giai đoạn thảo luận nhóm
+
+### 6. Lê Minh Trí
+* Mssv : 25127527
+* Git username: Trí Lê, Trí Lê HCMUS
+* Tổng lượng commit: 37 
+* Tóm tắt công việc/ đóng góp: 
+    * Thiết kế và xây dựng giao diện trang kết quả thực đơn: hiển thị tổng kết ngân sách, các tab thực đơn theo ngày và tính toán chi phí nấu ăn thực tế
+    * Phát triển thuật toán tiền xử lý lọc nguyên liệu dị ứng phân theo vai trò: loại bỏ hoàn toàn nhóm món ăn nếu chất dị ứng ở vai trò chính; giữ lại món và tự động xóa nguyên liệu khỏi danh sách thành phần, công thức chế biến cũng như danh sách đi chợ nếu chất dị ứng ở vai trò phụ
+    * Cập nhật logic bộ lập kế hoạch thực đơn, để đồng bộ và gợi ý bình thường các món có nguyên liệu dị ứng phụ sau khi đã lọc sạch thành phần đó
+    * Xây dựng chế độ thiết lập "Không có tủ lạnh": tự động chuyển chu kỳ mua sắm từ mỗi 3 ngày sang mua hằng ngày và ẩn quản lý tồn kho nguyên liệu tươi sống cho phù hợp điều kiện sinh hoạt của sinh viên
+    * Thiết kế lại và chuẩn hóa toàn bộ cơ sở dữ liệu món ăn và nguyên liệu từ đầu (reset dữ liệu cũ, loại bỏ trùng lặp và chuẩn hóa đơn vị đo lường, hạn sử dụng). 
+    * Xây dựng cấu trúc cơ sở dữ liệu phân cấp 3 tầng: **10 nhóm nguyên liệu chính × 5 nhánh nguyên liệu cụ thể × 5 món ăn = 250 món ăn** (mỗi món chính đều đi kèm rau củ và tinh bột cân đối). 
+    * Nghiên cứu và áp dụng tiêu chuẩn định lượng dinh dưỡng quân đội (~1.050 – 1.160 kcal/bữa chính) làm cơ sở tính toán khẩu phần, năng lượng, đạm, tinh bột và chất xơ cho toàn bộ 250 món ăn.
+
+### 7.Nguyễn Trung Kiên
 * Mssv : 25127397 
 * Git username: The-Kice
 * Tổng lượng commit: 10
@@ -62,6 +98,3 @@
     * Tester
     * Thuyết trình, làm/kiểm kê report. 
     * Tham gia xây dựng thuật toán của hệ thống
-
-
-
