@@ -41,7 +41,7 @@
 ### 3. Hồ Hoàng Tiến Dũng 
 * Mssv : 25127304
 * Git username: zun3017
-* Tổng lượng commit: 125
+* Tổng lượng commit: 117
 * Tóm tắt công việc/ đóng góp: 
     * Xây dựng khung giao diện web mới (trang chủ, đăng nhập, dashboard, giao diện sáng/tối Dark Mode & responsive) và tinh chỉnh UI 
     * Khởi tạo database món ăn ban đầu, xây dựng hệ thống tài khoản demo kèm dữ liệu mẫu phục vụ kiểm thử và demo nhóm
